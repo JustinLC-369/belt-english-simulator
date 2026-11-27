@@ -29,7 +29,19 @@ Other scripts:
 No account, API key, payment or internet service is required. History, results and mistakes are
 stored in the browser's `localStorage`.
 
-## Sharing it with someone else
+## Live version
+
+The app is published with GitHub Pages at
+<https://justinlc-369.github.io/belt-english-simulator/>. Anyone with the link can use it in
+Chrome or Edge; nothing to install. To publish a new version after changing the code:
+
+```powershell
+npm run deploy
+```
+
+That builds the app and pushes `dist/` to the `gh-pages` branch, which GitHub Pages serves.
+
+## Sharing it another way
 
 `npm run build:single` writes `dist/belt-simulator.html`: the whole app in one self-contained file.
 Send that file to anyone; they double-click it and it opens in their browser with no installation.
